@@ -53,8 +53,7 @@ class IceCream(PublishedModel):
         default=100,
         verbose_name='Порядок отображения'
     )
-    wrapper = models.OneToOneField(#пркккнеаро
-#                                   удар в спину14агмща
+    wrapper = models.OneToOneField(
         Wrapper,
         on_delete=models.SET_NULL,
         related_name='ice_cream',
